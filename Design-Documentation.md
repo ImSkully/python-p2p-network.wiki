@@ -1,5 +1,3 @@
-
-# Design Documentation
 This design documentation covers the principles behind the core of how each function works and why certain decisions were made during the development process. The overall code structure, functionality and features are outlined in further detail.
 
 ## I. Backend Design

@@ -52,9 +52,9 @@ Further on, some simple python string manipulation to remove all unrequired stri
 
 Skipping past the debug snippet of code, we can see that `theCommand` is checked with the contents of the `COMMANDS` array, and if the string of `theCommand` exists in this array, we fetch that command from the array under its index and then invoke the respective function, passing on our parameters.
 
-This command-to-function specific structure makes the code a lot more tidy and simpler to manage, rather than having every single command handler in the same function. It also provides development benefits as there is no need to parse the command parameters every time for each command as they are sent into each function as a separate parameter variable automatically as all `commandParameters` are split when sent to the command’s function.
+This command-to-function specific structure makes the code a lot more tidy and simpler to manage, rather than having every single command handler in the same function. It also provides development benefits as there is no need to parse the command parameters every time for each command as they are sent into each function as a separate parameter variable automatically as all `commandParameters` are split when sent to the command’s function. Additional to this, it also allows the seamless creation of new commands by simply adding a function to the `COMMANDS` dictionary.
 
-**Additional to this, it also allows the seamless creation of new commands by simply adding a function to the `COMMANDS` dictionary. It is to be noted that all inputs starting with a blackslash `/` on a client denotes commands to be sent to the server, and all input without a blackslash `/` are assumed to be client specific commands which are handled on the client and not sent to the server.**
+**It is to be noted that all inputs starting with a blackslash `/` on a client denotes commands to be sent to the server, and all input without a blackslash `/` are assumed to be client specific commands which are handled on the client and not sent to the server.**
 
 ## III. System Specifics
 ### Ping Command
